@@ -1,0 +1,8 @@
+$sideBarWidth: 210px;
+$hideSideBarWidth: 67px;
+$sideBarDuration: 210px;
+
+:export {
+  sideBarWidth: $sideBarWidth;
+  hideSideBarWidth: $hideSideBarWidth;
+}
